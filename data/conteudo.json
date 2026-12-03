@@ -1,0 +1,2448 @@
+{
+  "noticias": [
+    {
+      "slug": "3127",
+      "title": "Circular 3 XXI Acamizade",
+      "excerpt": "",
+      "date": "2026-11-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/07/Distintivo-Acamizade-300x237.jpg",
+      "local_image": "assets/img/noticias/3127.jpg"
+    },
+    {
+      "slug": "xxi-acamizade-envio-das-fichas-de-inscricao-ate-24-de-outubro",
+      "title": "XXI ACAMIZADE: envio das fichas de inscrição até 24 de outubro",
+      "excerpt": "",
+      "date": "2026-10-21",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/07/Distintivo-Acamizade-300x237.jpg",
+      "local_image": "assets/img/noticias/xxi-acamizade-envio-das-fichas-de-inscricao-ate-24-de-outubro.jpg"
+    },
+    {
+      "slug": "3089",
+      "title": "Calendário UEBES 2027 – versão 30/11/2026",
+      "excerpt": "",
+      "date": "2026-09-29",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/09/Capa2-768x211.jpg",
+      "local_image": "assets/img/noticias/3089.jpg"
+    },
+    {
+      "slug": "balanco-patrimonial-dre-e-parecer-da-comissao-fiscal-para-o-ano-2025",
+      "title": "Balanço Patrimonial, DRE e Parecer da Comissão Fiscal para o ano 2025",
+      "excerpt": "Apresentados e aprovados o Balanço Patrimonial, a Demonstração do Resultado do Exercício (DRE) e o Parecer da Comissão Fiscal referentes ao ano de 2025.",
+      "date": "2026-04-07",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/04/Capa2-768x211.png",
+      "local_image": "assets/img/noticias/balanco-patrimonial-dre-e-parecer-da-comissao-fiscal-para-o-ano-2025.png"
+    },
+    {
+      "slug": "calendario-anual-2026-dos-escoteiros-do-brasil-regiao-do-espirito-santo",
+      "title": "Calendário anual 2026 dos Escoteiros do Brasil Região do Espírito Santo",
+      "excerpt": "Os Escoteiros do Brasil Região do Espírito Santo está lançando o Calendário, com eventos e atividades previstas para todo o ano 2026.",
+      "date": "2025-09-29",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/09/Capa2-768x211.png",
+      "local_image": "assets/img/noticias/calendario-anual-2026-dos-escoteiros-do-brasil-regiao-do-espirito-santo.png"
+    },
+    {
+      "slug": "regiao-escoteira-do-espirito-santo-elege-novas-comissoes-fiscal-e-de-etica-e-disciplina",
+      "title": "Região Escoteira do Espírito Santo elege novas Comissões Fiscal e de Ética e Disciplina",
+      "excerpt": "",
+      "date": "2025-05-21",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/05/Capa5-768x211.png",
+      "local_image": "assets/img/noticias/regiao-escoteira-do-espirito-santo-elege-novas-comissoes-fiscal-e-de-etica-e-disciplina.png"
+    },
+    {
+      "slug": "calendario-anual-2025-dos-escoteiros-do-brasil-regiao-do-espirito-santo",
+      "title": "Calendário anual 2025 dos Escoteiros do Brasil Região do Espírito Santo",
+      "excerpt": "Os Escoteiros do Brasil Região do Espírito Santo está lançando o Calendário, com eventos e atividades previstas para todo o ano 2025.",
+      "date": "2025-05-07",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/09/Capa2-768x211.png",
+      "local_image": "assets/img/noticias/calendario-anual-2025-dos-escoteiros-do-brasil-regiao-do-espirito-santo.png"
+    },
+    {
+      "slug": "balanco-patrimonial-dre-e-parecer-da-comissao-fiscal-para-o-ano-2024",
+      "title": "Balanço Patrimonial, DRE e Parecer da Comissão Fiscal para o ano 2024",
+      "excerpt": "",
+      "date": "2025-03-25",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/03/Capa2-768x211.jpg",
+      "local_image": "assets/img/noticias/balanco-patrimonial-dre-e-parecer-da-comissao-fiscal-para-o-ano-2024.jpg"
+    },
+    {
+      "slug": "chapa-inscrita-para-a-eleicao-2025",
+      "title": "Chapa Inscrita para a Eleição 2025",
+      "excerpt": "",
+      "date": "2025-01-13",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/11/Banner-site-768x210.png",
+      "local_image": "assets/img/noticias/chapa-inscrita-para-a-eleicao-2025.png"
+    },
+    {
+      "slug": "candidatura-de-chapas-para-o-trienio-2025-2028",
+      "title": "Candidatura de Chapas para o Triênio 2025-2028",
+      "excerpt": "",
+      "date": "2024-11-28",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/11/Banner-site-768x210.png",
+      "local_image": "assets/img/noticias/candidatura-de-chapas-para-o-trienio-2025-2028.png"
+    },
+    {
+      "slug": "candidatura-para-a-comissao-eleitoral",
+      "title": "Candidatura para a Comissão Eleitoral Regional",
+      "excerpt": "Candidatura para a Comissão Eleitoral. Inscrições no período de 17 de outubro de 2024 à 31 de outubro 2024.",
+      "date": "2024-10-17",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/10/Banner-site-768x210.png",
+      "local_image": "assets/img/noticias/candidatura-para-a-comissao-eleitoral.png"
+    },
+    {
+      "slug": "calendario-anual-2024-dos-escoteiros-do-brasil-regiao-do-espirito-santo",
+      "title": "Calendário anual 2024 dos Escoteiros do Brasil Região do Espírito Santo",
+      "excerpt": "Os Escoteiros do Brasil Região do Espírito Santo estão lançando o Calendário 2024, com eventos e atividades previstas para todo o ano.",
+      "date": "2024-03-27",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/10/CalendarioRegional2024-768x278.png",
+      "local_image": "assets/img/noticias/calendario-anual-2024-dos-escoteiros-do-brasil-regiao-do-espirito-santo.png"
+    },
+    {
+      "slug": "2012",
+      "title": "Calendário anual 2023",
+      "excerpt": "Os Escoteiros do Brasil Região do Espírito Santo estão lançando o Calendário 2023",
+      "date": "2023-09-07",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/08/calendario-2023-768x278.png",
+      "local_image": "assets/img/noticias/2012.png"
+    },
+    {
+      "slug": "acamizade",
+      "title": "Acamizade",
+      "excerpt": "É com muita alegria que a Região Escoteira do Espírito Santo informa que chegamos aos 185 inscritos.",
+      "date": "2023-09-07",
+      "image": "",
+      "local_image": ""
+    }
+  ],
+  "eventos": [
+    {
+      "slug": "3130",
+      "title": "ESED 2027",
+      "excerpt": "ESED 2027 – Guarapari/ES – Inscrições até 11 de janeiro de 2027",
+      "date": "2026-11-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/11/Site-768x763.png",
+      "local_image": "assets/img/eventos/3130.png"
+    },
+    {
+      "slug": "21o-acamizade-2026",
+      "title": "21º ACAMIZADE 2026",
+      "excerpt": "21º ACAMIZADE – 20 a 22 de novembro de 2026 – Inscrições Paxtu 100",
+      "date": "2026-10-21",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/07/Distintivo-Acamizade-300x237.jpg",
+      "local_image": "assets/img/eventos/21o-acamizade-2026.jpg"
+    },
+    {
+      "slug": "curso-preliminar-nov-2026",
+      "title": "Curso Preliminar nov.2026",
+      "excerpt": "Curso Preliminar 2026 – Curso Preliminar – 7 e 8 e 14 e 15 de novembro de 2026 – Inscrições até 30 de outubro de 2026",
+      "date": "2026-09-30",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/09/Capa-300x298.jpg",
+      "local_image": "assets/img/eventos/curso-preliminar-nov-2026.jpg"
+    },
+    {
+      "slug": "reuniao-do-1o-grupo-de-gilwell-202",
+      "title": "Reunião do 1º Grupo de Gilwell 202",
+      "excerpt": "Reunião do 1º Grupo de Gilwell 2026 – 13 de setembro de 2026 – Inscrições até 10 de setembro de 2026",
+      "date": "2026-09-01",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/09/Distintivo-1-287x300.jpg",
+      "local_image": "assets/img/eventos/reuniao-do-1o-grupo-de-gilwell-202.jpg"
+    },
+    {
+      "slug": "curso-tecnico-de-imersao-de-ramos-2026",
+      "title": "Curso Técnico de Imersão de Ramos 2026",
+      "excerpt": "CTIR – 26 de setembro de 2026 – Inscrições até 20 de setembro de 2026",
+      "date": "2026-08-28",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/08/Alerta-1-300x300.png",
+      "local_image": "assets/img/eventos/curso-tecnico-de-imersao-de-ramos-2026.png"
+    },
+    {
+      "slug": "3077",
+      "title": "Desfile Cívico-Militar em comemoração ao Dia da Independência do Brasil 2026",
+      "excerpt": "Desfile Cívico-Militar em comemoração ao Dia da Independência do Brasil – 7 de setembro de 2026",
+      "date": "2026-08-17",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/08/7-de-setembro-1-300x300.png",
+      "local_image": "assets/img/eventos/3077.png"
+    },
+    {
+      "slug": "curso-intermediario-nas-linhas-escotistas-e-dirigentes-2026",
+      "title": "Curso Intermediário nas linhas Escotistas e Dirigentes 2026",
+      "excerpt": "Curso Intermediário – 17 e 18 de outubro de 2026 – Vila Velha/ES – inscrições até 30 de setembro de 2026",
+      "date": "2026-07-20",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/07/Alerta-2.png",
+      "local_image": "assets/img/eventos/curso-intermediario-nas-linhas-escotistas-e-dirigentes-2026.png"
+    },
+    {
+      "slug": "indaba-escoteira-regional-20",
+      "title": "Indaba Escoteira Regional 2026",
+      "excerpt": "Indaba Escoteira Regional – Colatina/ES – 22 e 23 de agosto de 2026",
+      "date": "2026-06-18",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/06/Distintivo-Indaba-2026-300x300.jpg",
+      "local_image": "assets/img/eventos/indaba-escoteira-regional-20.jpg"
+    },
+    {
+      "slug": "curso-ponta-de-flecha-senior",
+      "title": "Curso Ponta de Flecha Sênior 2026",
+      "excerpt": "Curso Ponta de Flecha Sênior – João Neiva/ES – 19 a 21 de junho de 2026",
+      "date": "2026-05-05",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/05/Distintivo-1-768x998.jpeg",
+      "local_image": "assets/img/eventos/curso-ponta-de-flecha-senior.png"
+    },
+    {
+      "slug": "3o-encontro-de-velhos-lobos",
+      "title": "3º Encontro de Velhos Lobos 2026",
+      "excerpt": "3º Encontro de Velhos Lobos – 30 e 31 de maio de 2026 – João Neiva/ES",
+      "date": "2026-05-05",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/05/Distintivo-300x283.jpeg",
+      "local_image": "assets/img/eventos/3o-encontro-de-velhos-lobos.png"
+    },
+    {
+      "slug": "assembleia-escoteira-regional-2026",
+      "title": "Assembleia Escoteira Regional 2026",
+      "excerpt": "7 de março de 2026 – 9h – Credenciamento até 28 de fevereiro de 2026",
+      "date": "2026-02-23",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/02/Capa-site-1-768x768.png",
+      "local_image": "assets/img/eventos/assembleia-escoteira-regional-2026.png"
+    },
+    {
+      "slug": "vi-arepio-2026",
+      "title": "VI AREPIO 2026",
+      "excerpt": "Inscrições até 10 de abril de 2026 via Paxtu100",
+      "date": "2026-02-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/02/Capa-site-pio-768x768.png",
+      "local_image": "assets/img/eventos/vi-arepio-2026.png"
+    },
+    {
+      "slug": "curso-preliminar-2026",
+      "title": "Curso Preliminar 2026",
+      "excerpt": "Curso Preliminar – 14 e 15 de março de 2026 – Inscrições até 05 de março de 2026",
+      "date": "2026-02-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2026/02/Capa-site-768x768.png",
+      "local_image": "assets/img/eventos/curso-preliminar-2026.png"
+    },
+    {
+      "slug": "curso-avancado-2",
+      "title": "Curso Avançado 2026",
+      "excerpt": "Curso Avançado – 11 a 13 de abril de 2026 – Colatina/ES",
+      "date": "2025-11-14",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/05/Copia-de-mobilizacao-2-768x598.png",
+      "local_image": "assets/img/eventos/curso-avancado-2.png"
+    },
+    {
+      "slug": "curso-ponta-de-flecha-do-ramo-escoteiro",
+      "title": "Curso Ponta de Flecha do Ramo Escoteiro 2025",
+      "excerpt": "Ponta de Flecha Ramo Escoteiro – 07 de novembro – 09 de novembro – Aracruz/ES",
+      "date": "2025-10-01",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/10/Capa-site-768x768.png",
+      "local_image": "assets/img/eventos/curso-ponta-de-flecha-do-ramo-escoteiro.png"
+    },
+    {
+      "slug": "desfile-civico-militar-de-7-de-setembro-de-2025",
+      "title": "Desfile Cívico-Militar de 7 de setembro de 2025",
+      "excerpt": "Desfile Cívico-Militar da Independência – 7 de setembro de 2025, domingo.",
+      "date": "2025-08-13",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/08/7-de-setembro-768x768.png",
+      "local_image": "assets/img/eventos/desfile-civico-militar-de-7-de-setembro-de-2025.png"
+    },
+    {
+      "slug": "curso-de-aperfeicoamento-de-tecnicas-do-ar-catar-jovem",
+      "title": "Curso de Aperfeiçoamento de Técnicas do Ar – CATAr Jovem",
+      "excerpt": "",
+      "date": "2025-07-22",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/07/Imagem-do-WhatsApp-de-2025-07-21-as-18.48.32_79368f10-768x960.jpg",
+      "local_image": "assets/img/eventos/curso-de-aperfeicoamento-de-tecnicas-do-ar-catar-jovem.jpg"
+    },
+    {
+      "slug": "xix-aventura-senior-region",
+      "title": "XIX Aventura Sênior Regional",
+      "excerpt": "XIX Aventura Sênior Regional – Matilde – Alfredo Chaves – Inscrições até 05 de setembro de 2025.",
+      "date": "2025-07-18",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/07/Capa-site-5-768x768.png",
+      "local_image": "assets/img/eventos/xix-aventura-senior-region.png"
+    },
+    {
+      "slug": "curso-preliminar-joao-neiva-2025",
+      "title": "Curso Preliminar João Neiva 2025",
+      "excerpt": "Curso Preliminar – 6 e 7 de setembro de 2025 – João Neiva/ES",
+      "date": "2025-07-10",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/07/Capa-site-4-768x768.png",
+      "local_image": "assets/img/eventos/curso-preliminar-joao-neiva-2025.png"
+    },
+    {
+      "slug": "indaba-regional-202",
+      "title": "Indaba Regional 2025",
+      "excerpt": "Indaba Regional 2025 – 2 de agosto de 2025 – CCI Aracruz/ES",
+      "date": "2025-07-02",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/07/Capa-site-3-768x768.png",
+      "local_image": "assets/img/eventos/indaba-regional-202.png"
+    },
+    {
+      "slug": "modulo-de-assessor-pessoal-de-formacao",
+      "title": "Módulo de Assessor Pessoal de Formação",
+      "excerpt": "Módulo de APF – Inscrições até 10/07/2025 – Grande Vitória",
+      "date": "2025-07-02",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/07/Capa-site-2-768x768.png",
+      "local_image": "assets/img/eventos/modulo-de-assessor-pessoal-de-formacao.png"
+    },
+    {
+      "slug": "curso-tecnico-de-atividades-ao-ar-livre",
+      "title": "Curso Técnico de Atividades ao Ar Livre.",
+      "excerpt": "CTA – 14 e 15 de junho – Aracruz/ES",
+      "date": "2025-05-13",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/05/Copia-de-mobilizacao-1-768x598.png",
+      "local_image": "assets/img/eventos/curso-tecnico-de-atividades-ao-ar-livre.png"
+    },
+    {
+      "slug": "curso-prelimina",
+      "title": "Curso Preliminar",
+      "excerpt": "Curso Preliminar – 31 de maio e 1 junho de 2025 – Vila Velha/ES",
+      "date": "2025-05-13",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/05/Copia-de-mobilizacao-768x598.png",
+      "local_image": "assets/img/eventos/curso-prelimina.png"
+    },
+    {
+      "slug": "interclas-2025",
+      "title": "INTERCLÃS 2025",
+      "excerpt": "INTERCLÃS 2025 – 23 a 25 de maio de 2025 Sítio Melloti – Colatina/ES",
+      "date": "2025-04-17",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/04/Copia-de-mobilizacao-768x598.png",
+      "local_image": "assets/img/eventos/interclas-2025.png"
+    },
+    {
+      "slug": "7o-acampalobos",
+      "title": "7º ACAMPALOBOS",
+      "excerpt": "7º ACAMPALOBOS – Inscrições de 01/02/2025 a 04/06/2024 – Colégio Marista – Colatina/ES",
+      "date": "2025-04-01",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/02/capa3-768x598.jpg",
+      "local_image": "assets/img/eventos/7o-acampalobos.jpg"
+    },
+    {
+      "slug": "2893",
+      "title": "REUNIÃO EXTRAORDINÁRIA DA ASSEMBLEIA REGIONAL DA UNIÃO DOS ESCOTEIROS DO BRASIL – REGIÃO DO ESPÍRITO SANTO",
+      "excerpt": "Reunião Extraordinária da Assembleia da União dos Escoteiros do Brasil – Região do Espírito Santo",
+      "date": "2025-03-29",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/03/Capa-site-1-768x768.png",
+      "local_image": "assets/img/eventos/2893.png"
+    },
+    {
+      "slug": "curso-intermediario-maio-2025",
+      "title": "Curso Intermediário maio 2025",
+      "excerpt": "Curso Intermediário – Inscrições até 30/04/2025 – Cachoeiro de Itapemirim",
+      "date": "2025-03-27",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/03/Capa-site2-768x768.png",
+      "local_image": "assets/img/eventos/curso-intermediario-maio-2025.png"
+    },
+    {
+      "slug": "curso-preliminar-marco-2025",
+      "title": "Curso Preliminar março 2025",
+      "excerpt": "Curso Preliminar – Inscrições de 06/02/2025 a 15/03/2025 – Aracruz e Cachoeiro de Itapemirim",
+      "date": "2025-03-27",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/03/Capa-site-768x768.png",
+      "local_image": "assets/img/eventos/curso-preliminar-marco-2025.png"
+    },
+    {
+      "slug": "assembleia-ordinaria-ueb-es-2025",
+      "title": "Assembleia Ordinária UEB/ES 2025",
+      "excerpt": "O edital convoca a Assembleia Regional da UEB-ES em 16 de março de 2025, em Aracruz, para eleições, deliberação de relatórios e indicação de representantes.",
+      "date": "2025-02-06",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2025/02/Assembleia--768x768.png",
+      "local_image": "assets/img/eventos/assembleia-ordinaria-ueb-es-2025.png"
+    },
+    {
+      "slug": "curso-de-aperfeicoamento-em-tecnicas-do-ar-catar-i",
+      "title": "Curso de Aperfeiçoamento em Técnicas do Ar (CATAr I)",
+      "excerpt": "Curso de Aperfeiçoamento em Técnicas do Ar (CATAr I) – 28 e 29 de setembro de 2024 – Aeroclube Vila Velha/ES",
+      "date": "2024-08-09",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/08/Capa1-768x598.png",
+      "local_image": "assets/img/eventos/curso-de-aperfeicoamento-em-tecnicas-do-ar-catar-i.png"
+    },
+    {
+      "slug": "curso-preliminar-2",
+      "title": "Curso Preliminar",
+      "excerpt": "Curso Preliminar – 17 e 18/08/2024 – Colatina e Mimoso do Sul/ES",
+      "date": "2024-08-09",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/08/Capa-768x598.png",
+      "local_image": "assets/img/eventos/curso-preliminar-2.png"
+    },
+    {
+      "slug": "acampamento-regional-capixaba",
+      "title": "10º Acampamento Regional Capixaba",
+      "excerpt": "Acampamento Regional Capixaba – 15, 16 e 17 de novembro de 2024",
+      "date": "2024-08-09",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/06/ARCA-768x598.png",
+      "local_image": "assets/img/eventos/acampamento-regional-capixaba.png"
+    },
+    {
+      "slug": "modulo-assessor-pessoal-de-formacao",
+      "title": "Módulo Assessor Pessoal de Formação",
+      "excerpt": "Módulo Assessor Pessoal de Formação – 24/08/2024 – Aracruz/ES",
+      "date": "2024-07-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/07/Banner-768x598.png",
+      "local_image": "assets/img/eventos/modulo-assessor-pessoal-de-formacao.png"
+    },
+    {
+      "slug": "indaba-regional-2024",
+      "title": "Indaba Regional 2024",
+      "excerpt": "Indaba Regional 03 a 04/08/2024 Aracruz/ES",
+      "date": "2024-06-28",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/06/Indaba-768x598.png",
+      "local_image": "assets/img/eventos/indaba-regional-2024.png"
+    },
+    {
+      "slug": "curso-intermediario-linhas-escotista-e-dirigente",
+      "title": "Curso Intermediário linhas Escotista e Dirigente",
+      "excerpt": "05 a 07/07/2024 – João Neiva/ES",
+      "date": "2024-05-24",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/05/CIED-768x598.png",
+      "local_image": "assets/img/eventos/curso-intermediario-linhas-escotista-e-dirigente.png"
+    },
+    {
+      "slug": "curso-tecnico-de-atividades",
+      "title": "Curso Técnico de Atividades",
+      "excerpt": "CTA 2024",
+      "date": "2024-05-03",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/05/Site-768x598.png",
+      "local_image": "assets/img/eventos/curso-tecnico-de-atividades.png"
+    },
+    {
+      "slug": "curso-curso-ponta-de-flecha-2024",
+      "title": "Curso Ponta de Flecha 2024",
+      "excerpt": "De 7 a 9/06/2024 Aracruz/ES",
+      "date": "2024-04-24",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/04/Capa2-768x598.png",
+      "local_image": "assets/img/eventos/curso-curso-ponta-de-flecha-2024.png"
+    },
+    {
+      "slug": "curso-de-interpretacao-do-livro-da-jangal",
+      "title": "Curso de Interpretação do Livro da Jângal",
+      "excerpt": "De 04 e 05/05/2024 João Neiva",
+      "date": "2024-03-28",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/03/Livro_Jangal-768x211.png",
+      "local_image": "assets/img/eventos/curso-de-interpretacao-do-livro-da-jangal.png"
+    },
+    {
+      "slug": "curso-preliminar",
+      "title": "Curso Preliminar",
+      "excerpt": "06 a 07 de abril de 2024 Ecoporanga e Grande Vitória",
+      "date": "2024-03-28",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/03/Faixa-300x82-1.png",
+      "local_image": "assets/img/eventos/curso-preliminar.png"
+    },
+    {
+      "slug": "dia-de-mobilizacao-em-apoio-a-comunidade-de-mimoso-do-sul",
+      "title": "Dia de Mobilização em apoio à comunidade de Mimoso do Sul",
+      "excerpt": "",
+      "date": "2024-03-26",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/03/Foto-1-768x598.png",
+      "local_image": "assets/img/eventos/dia-de-mobilizacao-em-apoio-a-comunidade-de-mimoso-do-sul.png"
+    },
+    {
+      "slug": "ago_2024",
+      "title": "Assembleia Regional UEBES 2024",
+      "excerpt": "Reunião Ordinária da Assembleia Regional da UEB-ES, a ser realizada em Vitória/ES, 03 de março de 2024.",
+      "date": "2024-01-31",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2024/01/Capa-768x211.png",
+      "local_image": "assets/img/eventos/ago_2024.png"
+    },
+    {
+      "slug": "mutirao",
+      "title": "MUTIRÃO",
+      "excerpt": "A Diretoria Regional de Métodos Educativos através da Equipe Regional de Gestão de Adultos",
+      "date": "2023-10-14",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/10/mutirao-768x211.png",
+      "local_image": "assets/img/eventos/mutirao.png"
+    },
+    {
+      "slug": "curso-avancado",
+      "title": "CURSO AVANÇADO",
+      "excerpt": "Atendendo às necessidades formativas para qualificação de escotistas e dirigentes.",
+      "date": "2023-08-01",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/05/CA-faixa-768x211.png",
+      "local_image": "assets/img/eventos/curso-avancado.png"
+    },
+    {
+      "slug": "catar-jovem",
+      "title": "CATAR JOVEM",
+      "excerpt": "As inscrições deverão ser realizadas até o dia 31/07/2023. Acessar Meu Paxtu",
+      "date": "2023-08-01",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/07/CATAr-Jovem-768x211.png",
+      "local_image": "assets/img/eventos/catar-jovem.png"
+    },
+    {
+      "slug": "indaba-regional",
+      "title": "INDABA REGIONAL",
+      "excerpt": "A Diretoria Regional abre inscrição para Indaba Regional, visando promover o intercâmbio de ideias",
+      "date": "2023-07-31",
+      "image": "https://escoteiroses.org.br/wp-content/uploads/2023/07/indaba-regional-linhares-ES-768x211.png",
+      "local_image": "assets/img/eventos/indaba-regional.png"
+    }
+  ],
+  "paginas": {
+    "seja-escoteiro.html": {
+      "title": "Seja Escoteiro",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "SEJA ESCOTERIO"
+        },
+        {
+          "tag": "p",
+          "text": "FAÇA PARTE DESTE MOVIMENTO QUE JÁ CONTA COM MAIS DE 57 MILHÕES DE PESSOAS EM TODO O MUNDO."
+        },
+        {
+          "tag": "h2",
+          "text": "SOBRE NÓS"
+        },
+        {
+          "tag": "p",
+          "text": "O Escotismo é um movimento educacional de jovens que conta com a colaboração de adultos, e valoriza a participação de pessoas de todas as origens sociais, etnias e credos. O Escotismo é um movimento educacional não formal que visa proporcionar aos jovens o seu desenvolvimento pessoal em diferentes áreas, de forma variada e motivadora, que atenda às necessidades das novas gerações."
+        },
+        {
+          "tag": "p",
+          "text": "Os Escoteiros do Brasil são uma ONG centenária com atuação nacional, de caráter educacional, cultural, beneficente e filantrópico, que congrega todos que praticam o Escotismo no Brasil."
+        },
+        {
+          "tag": "h2",
+          "text": "Missão"
+        },
+        {
+          "tag": "p",
+          "text": "Contribuir para a educação de jovens, por meio de um sistema de valores baseado na Promessa e na Lei Escoteira. Por meio desses valores, ajudamos os jovens a serem protagonistas na construção de um mundo melhor, onde as pessoas se realizem como indivíduos e desempenhem um papel construtivo na sociedade."
+        },
+        {
+          "tag": "h2",
+          "text": "Visão"
+        },
+        {
+          "tag": "p",
+          "text": "Até 2023, o Escotismo no Brasil será o mais relevante movimento de educação juvenil, possibilitando que 200 mil jovens sejam cidadãos e cidadãs ativos que inspirem mudanças positivas em suas comunidades e no mundo."
+        },
+        {
+          "tag": "h1",
+          "text": "O ADULTO VOLUNTÁRIO"
+        },
+        {
+          "tag": "p",
+          "text": "O adulto voluntário é a ferramenta pela qual o Escotismo acontece, que possibilita que o jovem seja o protagonista e o foco de nosso Movimento."
+        },
+        {
+          "tag": "h2",
+          "text": "ESCOTISTA"
+        },
+        {
+          "tag": "p",
+          "text": "O escotista é o voluntário que atua diretamente com os jovens. É ele quem incentiva e acompanha o desenvolvimento de cada criança, adolescente ou jovem e quem prepara as atividades, de forma que sejam desafiadoras, progressivas e atraentes."
+        },
+        {
+          "tag": "p",
+          "text": "É necessário que o escotista seja um grande motivador no processo de desenvolvimento do jovem, auxiliando-o no acolhimento, nas etapas de progressão, incentivando suas conquistas, propondo atividades atrativas, orientando individualmente e estreitando a relação entre a família e o Grupo Escoteiro."
+        },
+        {
+          "tag": "p",
+          "text": "É fundamental que os voluntários que atuam como escotistas compreendam a importância do seu papel como educador e do seu exemplo pessoal."
+        },
+        {
+          "tag": "h2",
+          "text": "DIRIGENTE"
+        },
+        {
+          "tag": "p",
+          "text": "O dirigente é quem atua nos bastidores realizando o planejamento estratégico, tático e operacional, cuidando da execução e da integração dos processos, fazendo a gestão dos adultos voluntários, das finanças, da aquisição de materiais e serviços, da comunicação interna e externa, sempre atento à qualidade e à implementação das melhores práticas de gestão nos níveis Local, Regional e Nacional."
+        },
+        {
+          "tag": "p",
+          "text": "É o dirigente que assume a operação da Organização Escoteira, cuida da máquina administrativa e zela pela harmonia das pessoas e dos processos, de modo que os escotistas possam focar nas principais joias de nossa instituição que são as crianças e os jovens."
+        },
+        {
+          "tag": "h2",
+          "text": "POR QUE SER VOLUNTÁRIO DO MOVIMENTO ESCOTEIRO?"
+        },
+        {
+          "tag": "h2",
+          "text": "Orientação e Educação"
+        },
+        {
+          "tag": "p",
+          "text": "Oferecemos um programa de formação continuada para os voluntários, fundamentado na responsabilidade de cada um pelo seu próprio desenvolvimento e com o objetivo de garantirmos a qualidade na entrega dos resultados esperados pelo Movimento Escoteiro."
+        },
+        {
+          "tag": "h2",
+          "text": "Amizades para a Vida"
+        },
+        {
+          "tag": "p",
+          "text": "Oportunidade de estar diretamente conectado com pessoas de sua cidade, de sua região, do nosso país e do mundo inteiro, compartilhando valores e construindo laços que duram por toda a vida."
+        },
+        {
+          "tag": "h2",
+          "text": "Desenvolvimento Sustentável"
+        },
+        {
+          "tag": "p",
+          "text": "Participação ativa no desenvolvimento da sociedade com reconhecimento e respeito à dignidade do ser humano e ao equilíbrio e preservação do meio ambiente."
+        },
+        {
+          "tag": "h2",
+          "text": "Vida ao Ar Livre"
+        },
+        {
+          "tag": "p",
+          "text": "A oportunidade de vivência com os jovens, orientando-os a se tornarem cidadãos e líderes responsáveis, com atividades progressivas, atraentes e variadas, compreendendo vida ao ar livre e contato com a natureza."
+        },
+        {
+          "tag": "h2",
+          "text": "O QUE DIZEM OS NOSSOS VOLUNTÁRIOS"
+        },
+        {
+          "tag": "p",
+          "text": "“Com o escotismo, vieram inovações e aprendizados que profissionalmente contribuíram para meu desenvolvimento, desenvoltura e interação social em minha vida acadêmica, sempre reforçando e enaltecendo os princípios sócio-educativos culturais de uma sociedade justa e fraterna.”"
+        },
+        {
+          "tag": "h2",
+          "text": "Flavio Rodrigues"
+        },
+        {
+          "tag": "p",
+          "text": "Região Escoteira do Espírito Santo"
+        },
+        {
+          "tag": "h2",
+          "text": "Marcos Soares"
+        },
+        {
+          "tag": "p",
+          "text": "11º/ES Grupo Escoteiro do Mar Ilha de Vitória"
+        },
+        {
+          "tag": "p",
+          "text": "“Antes de colocar o meu filho no Movimento Escoteiro eu pensava que só crianças e jovens poderiam participar. Depois, descobri que adultos também podem participar, independentemente de ter filho ou não, e com isso aprenderem, evoluírem e se divertirem da mesma forma que os jovens.”"
+        },
+        {
+          "tag": "p",
+          "text": "“O escotismo me permitiu as maiores emoções, os melhores amigos e os aprendizados que me tornaram o homem que sou hoje.”"
+        },
+        {
+          "tag": "h2",
+          "text": "Dalmar Lacerda"
+        },
+        {
+          "tag": "p",
+          "text": "Região Escoteira do Espírito Santo"
+        },
+        {
+          "tag": "h2",
+          "text": "Luciano Rodrigues"
+        },
+        {
+          "tag": "p",
+          "text": "12º/ES Grupo Escoteiro Marista"
+        },
+        {
+          "tag": "p",
+          "text": "“O Escotismo está em mim! Todos os dias me proporciona uma visão diferenciada de tudo que está ao nosso redor. O Movimento Escoteiro é o meu território, pois o sentimento de pertencimento me fortalece para fazer o bem ao próximo e transformar tudo e a todos em uma melhor versão de si mesmo.”"
+        },
+        {
+          "tag": "p",
+          "text": "“O Escotismo é para mim meu estilo de vida, onde posso proporcionar aos jovens boas práticas para se tornarem bons cidadãos, dignos de confiança, caráter, dignidade e úteis para a Sociedade.”"
+        },
+        {
+          "tag": "h2",
+          "text": "Junior Almeida"
+        },
+        {
+          "tag": "p",
+          "text": "Região Escoteira do Espírito Santo"
+        },
+        {
+          "tag": "h2",
+          "text": "Jodelson Sabino"
+        },
+        {
+          "tag": "p",
+          "text": "11º/ES Grupo Escoteiro do Mar Ilha de Vitória"
+        },
+        {
+          "tag": "p",
+          "text": "minha experiência como voluntário do Movimento Escoteiro tem agregado competências que me são úteis na vida pessoal e profissional.”"
+        },
+        {
+          "tag": "h2",
+          "text": "VENHA SER UM ESCOTEIRO"
+        },
+        {
+          "tag": "p",
+          "text": "Se você tem mais de 18 anos, está procurando um trabalho voluntário e quer fazer parte da melhor ONG de educação do Brasil em 2021, não espere nem mais um minuto! Prepare um documento com o seu currículo, clique no botão abaixo e preencha o formulário de inscrição para participar do processo de seleção de voluntários!"
+        }
+      ],
+      "links": []
+    },
+    "primordios.html": {
+      "title": "Os primórdios do Escotismo Capixaba",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Escotismo Capixaba"
+        },
+        {
+          "tag": "h2",
+          "text": "Como tudo começou​"
+        },
+        {
+          "tag": "p",
+          "text": "A mais antiga referência conhecida sobre Escotismo no espírito Santo foi uma correspondência trocada entre Baden-Powell e o educador e pastor norte-americano Loren Marion Reno, fundador do Colégio Americano Batista de Vitória em 14 de junho de 1915. Assim, adotou-se essa data como o marco inicial do Escotismo Capixaba."
+        },
+        {
+          "tag": "p",
+          "text": "Ao contrário do que antes se pensava, o Escotismo estabeleceu-se no Espírito Santo de forma organizada e, até onde sabemos, bem documentada pelos jornais da época, alguns sendo veículos de divulgação oficial, uma vez que o Escotismo era tido por muitos como um movimento de Estado. Porém, desde cedo se tratou do Movimento como educacional, e, assim, ficou sob a orientação de professores e coordenados pela Secretaria de Instrução do Espírito Santo, hoje, Secretaria de Estado de Educação. Surgiram Grupos Escoteiros em vários lugares no Espírito Santo, tanto na capital como no interior, alguns registrados oficialmente e outros não, certamente imaginando que um registro da prefeitura local fosse suficiente."
+        },
+        {
+          "tag": "p",
+          "text": "Surgido em escolas, sob a orientação de padres e professores e tido por muitos como um movimento de Estado, o Escotismo Capixaba foi fundado em vários lugares, não havendo um registro formal sobre este feito, a não ser pelas raras fotografias da época, pelos recortes de jornais e pelas lembranças transmitidas pela oralidade, as quais levam-nos a crer que o primeiro núcleo foi formado na cidade de Guaçuí numa reunião marcada pelo, então, Comissário Nacional de Escoteiros de Terra, Gabriel Skinner e por autoridades educacionais do estado.Skinner tornou, mais tarde, o fundador da Associação Espírito Santense de Escoteiros e o primeiro responsável pelo Escotismo no estado, tendo sido uma das oito pessoas que, em outubro de 1936, primeiro receberam, junto com o Lorde Robert Baden-Powell, fundador do Escotismo, a medalha Tapir de Prata(1), criada com a fundação da União dos Escoteiros do Brasil, em 1924, e definida nos regulamentos como “a recompensa honorífica de mais alto mérito escoteiro”."
+        },
+        {
+          "tag": "p",
+          "text": "Gabriel Skinner, permaneceu como responsável pelo Escotismo no Espírito Santo até novembro de 1930, quando foi substituído pelo professor capixaba Eduardo de Andrade e Silva."
+        },
+        {
+          "tag": "h2",
+          "text": "Anos 30"
+        },
+        {
+          "tag": "p",
+          "text": "Em 18 de novembro de 1933, foi criada a Federação Espírito Santense de Bandeirantes Escolares, pelo interventor federal João Funaro Bley. Naquela época, surgiram os “Chefes Históricos” como os Professores Eduardo, Placidino Passos, Aflordízio de Carvalho e outros. A Esposa do Professor Eduardo, a Professora Agripina de Andrade e Silva, foi Chefe de Bandeirantes e autora do Hino do Escoteiro Capixaba. Naquela época, o trabalho educacional do Escotismo era obrigatório para os professores da rede pública, tendo sido criado um campo-escola, onde os adultos voluntários passavam um mês acampados, recebendo visitas dos familiares nos finais de semana."
+        },
+        {
+          "tag": "p",
+          "text": "Em 1935, um feito de dois Escoteiros do Mar capixabas assombrou a todos. Eugênio Trombini Pellerano e Maurício JúdiceAchiamé embarcaram na pequena jangada Scarpa e navegaram de Vitória ao Rio de Janeiro, numa aventura que” arrepiou o cabelo de muitos adultos”. Durante o percurso, corrigiram, inclusive, a posição do Baixio de Siri na carta náutica editada pela Marinha do Brasil. Eugênio Pellerano veio a ocupar, posteriormente, importantes cargos na Diretoria Regional da UEB-ES. Foi um renomado professor, inventor, pesquisador e físico, com trabalhos no campo da Astrofísica."
+        },
+        {
+          "tag": "h2",
+          "text": "Anos 40"
+        },
+        {
+          "tag": "p",
+          "text": "Na Segunda Grande Guerra, os Escoteiros Capixabas atuaram na proteção do litoral. Por causa das imigrações alemã e italiana no estado, havia inimigos infiltrados na população e esses poderiam ter contatos com seus países pelo mar, principalmente à noite. Os Escoteiros capixabas descobriram pontos luminosos de avisos nas praias e os mostraram às autoridades militares. Um jornal de circulação nacional publicou o feito e, no ufanismo da época, alcunhou os Escoteiros capixabas de “Guardiães do Brasil”."
+        },
+        {
+          "tag": "p",
+          "text": "Em 8 de janeiro de 1941, morreu Baden-Powell, e, do Espírito Santo, partiu uma jornada de luto a pé que terminaria no Rio de Janeiro. No caminho, juntaram-se os Escoteiros da Bahia e de Minas Gerais, além de outros procedentes dos estados de São Paulo e Paraná."
+        },
+        {
+          "tag": "h2",
+          "text": "Anos 50"
+        },
+        {
+          "tag": "p",
+          "text": "Na década de 1950, Ernesto Guimarães (1897 – 1960), poeta, teatrólogo, escritor, desembargador e Presidente do Tribunal de Justiça assumiu a presidência da Região Escoteira do Espírito Santo, sendo o autor da tese “A Justiça e o Escotismo” apresentado no Congresso Luso-Brasileiro em São José do Calçado. Nessa época, a Federação Espírito-Santense de Escoteiros tinha uma sede própria, localizada no térreo da Rua Nestor Gomes, 87, em frente ao Palácio Anchieta."
+        },
+        {
+          "tag": "p",
+          "text": "Em 1952 seis grupos escoteiros funcionavam oficialmente no Espírito Santo, distribuídos em três cidades e totalizando um contingente de 106 pessoas."
+        },
+        {
+          "tag": "h2",
+          "text": "Anos 60"
+        },
+        {
+          "tag": "p",
+          "text": "Bem no princípio, da década, o Escotismo Capixaba se expandiu significativamente, principalmente graças aos trabalhos de professores como o Irmão Leonardo Machado que fundou os dois Grupos Escoteiros Maristas no Espírito Santo, nos respectivos colégios instalados nos municípios de Vila Velha e Colatina."
+        },
+        {
+          "tag": "p",
+          "text": "Um destaque a ser dado no estado na década de 1960 foi o Bandeirantismo. Organizado e bem difundido, principalmente na Grande Vitória, a existência de tanto um como outro movimento badeniano provocava um incentivo mútuo entre jovens de ambos os sexos. Era uma época que somente homens, com exceção das Chefes de Alcateia, poderiam ser escoteiros e somente mulheres poderiam ser bandeirantes. Os encontros juntos, com festivais de dança e outras festas de confraternização, ou mesmo os acampamentos em conjunto, mesmo com as normas rigorosas da época que tornavam as manifestações afetivas entre jovens de sexos diferentes praticamente uma aventura dignas de constarem em romances, eram muito celebrados. Não raramente um escoteiro namorava uma bandeirante e isso era muito bem comentado na época!"
+        },
+        {
+          "tag": "p",
+          "text": "O governo militar estimulava o Escotismo, e alguns Grupos cresceram bastante. Nessa época surgiram novos nomes de destaque no Escotismo Capixaba, dentre eles Agenor de Souza Lé, um eminente professor e Chefe Escoteiro de São Mateus. Seu tempo no Movimento, até onde se saiba, foi curto, mas ele influenciou o Movimento o suficiente para formar-se, após seu falecimento, um"
+        },
+        {
+          "tag": "p",
+          "text": "Grupo Escoteiro com seu nome, que é, hoje, o mais antigo do Estado."
+        },
+        {
+          "tag": "p",
+          "text": "A foto à direita é de 21/08/1966 e de autoria desconhecida. Trata-se da promessa do irmão Gava (mais alto). O mais baixo é o"
+        },
+        {
+          "tag": "h2",
+          "text": "Anos 70"
+        },
+        {
+          "tag": "p",
+          "text": "Escoteiros e bandeirantes do Espírito Santo. Contribuição do Chefe Luiz Severino Neto."
+        },
+        {
+          "tag": "p",
+          "text": "A década de 1970 experimentou um crescimento numérico de Escoteiros no Espírito Santo."
+        },
+        {
+          "tag": "p",
+          "text": "João Cabas Filho talvez tenha sido o mais polêmico dirigente regional da história do Escotismo capixaba. Sua importância histórica é tamanha que esses anos setenta são conhecidos, no contexto do Escotismo Capixaba, como “A era Cabas”. Com sua personalidade forte, ajudada pelo corpanzil e vozeirão, em todas as vezes que se apresentava, fosse em eventos escoteiros ou não, iniciava com um discurso arrastado, mas motivador, lembrando suas próprias qualidades e experiências com as mesmas palavras: “Esse que vos fala, com quarenta anos de escotismo…” . Cabas transformou sua casa num escritório organizado e, quando Comissário Regional, iniciou um período de expansão numérica e de importância política e social do Movimento no Espírito Santo, em que o Escotismo fazia parte de todos os grandes eventos no Estado."
+        },
+        {
+          "tag": "p",
+          "text": "O maior triunfo de Cabas foi trazer ao Espírito Santo a Reunião do Conselho Nacional da União dos Escoteiros do Brasil, na sua XXVIII edição, em Guarapari, em abril de 1977. Foi uma reunião importante no contexto nacional e, para o Escotismo Capixaba, foi um acontecimento único e inesquecível! Nunca se viu tantos grandes e importantes escotistas e dirigentes juntos antes, e nunca se viu tantas autoridades importantes valorizando o Movimento"
+        },
+        {
+          "tag": "p",
+          "text": "(1)Por que a mais alta condecoração da União dos Escoteiros do Brasil é um tapir?"
+        },
+        {
+          "tag": "p",
+          "text": "Logo após a consolidação do Movimento Escoteiro, seguiu-se pelo mundo a tradição em que cada país escolheu um animal para sua mais alta comenda. É assim no caso do Lobo de Prata (Inglaterra), Búfalo de Prata (Estados Unidos) e por aí vai. Todas estas altas condecorações, espalhadas pelo mundo, são de prata justamente porque não é um metal tão nobre como o ouro, não dando a ideia de ostentação e poder. Sendo também uma tradição de reservar o grau ouro para a nobreza."
+        },
+        {
+          "tag": "p",
+          "text": "A criação do “Tapir de Prata”, para nós brasileiros, foi feita em 1924, ano em que as lembranças da I Guerra Mundial ainda eram muito recentes e a paz mundial era extremamente valorizada. O tapir foi escolhido justamente por ser um animal pacífico demais, herbívoro, que não faz mal a ninguém. Vivendo em harmonia em seu ambiente."
+        },
+        {
+          "tag": "p",
+          "text": "Fonte: Manual de Reconhecimento e uso de Condecorações e Recompensas, 3a edição, Outubro de 2013, União dos Escoteiros do Brasil – Escritório Nacional"
+        },
+        {
+          "tag": "p",
+          "text": "texto: Ricardo Coelho dos Santos, edição: Jodelson Sabino"
+        }
+      ],
+      "links": []
+    },
+    "distritos.html": {
+      "title": "Distritos Escoteiros",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Distritos Escoteiros"
+        },
+        {
+          "tag": "h2",
+          "text": "Distritos"
+        },
+        {
+          "tag": "p",
+          "text": "Tomando como base as Macrorregiões de Gestão Administrativa do Governo do Estado do Espírito Santo, nossa Região Escoteira está dividida em quatro Distritos Escoteiros, nomeados de acordo com os principais rios que cortam seus municípios, transmitindo não só a ideia de fluidez mas também de capilaridade, com os pequenos cursos de água, como cór regos, riachos e ribeirões se juntando para fortalecer os rios."
+        },
+        {
+          "tag": "p",
+          "text": "A proposta dos novos Distritos Escoteiros é integrar os Grupos Escoteiros que estão geograficamente próximos uns dos outros, compartilhando informações, experiências e atividades e buscando soluções, com a Diretoria Regional, para seus desafios em comum."
+        },
+        {
+          "tag": "h2",
+          "text": "Logos"
+        },
+        {
+          "tag": "p",
+          "text": "Os logos dos Distritos Escoteiros compartilham as cores da bandeira do Espírito Santo: rosa, azul e branco, significando a nossa união como uma só Região Escoteira."
+        },
+        {
+          "tag": "p",
+          "text": "As estrelas, uma para cada Distrito, estão posicionadas nos quatro pontos cardeais do nosso Estado (Norte, Sul, Leste e Oeste). O design desses logos foi um trabalho voluntário do Chefe Róbson Tambarotti, da Agency Design , de Cachoeiro de Itapemirim."
+        },
+        {
+          "tag": "h2",
+          "text": "1 - Distrito Rio São Mateus"
+        },
+        {
+          "tag": "p",
+          "text": "Cobre a região norte do Estado, incluindo São Mateus, Ecoporanga e Conceição da Barra, e é representando por uma pena, que remete aos índios Aimorés, primeiros habitantes daquelas terras."
+        },
+        {
+          "tag": "h2",
+          "text": "7º/ES Grupo Escoteiro Agenor de Souza Lé"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Pernambuco, 90 Boa Vista Tel: (27) 99817-9312"
+        },
+        {
+          "tag": "h2",
+          "text": "21°/ES Guarany"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Maria Ortiz, 89 (em frente ao COPBEM) Centro Tel: (27) 99986-8008"
+        },
+        {
+          "tag": "h2",
+          "text": "23°/ES Grupo Escoteiro Nhambu Ecoporanga"
+        },
+        {
+          "tag": "p",
+          "text": "A. Floriano Rubim, s/n° Centro Tel: (27) 99754-7598"
+        },
+        {
+          "tag": "h2",
+          "text": "2 - Distrito Rio Doce"
+        },
+        {
+          "tag": "p",
+          "text": "Abrangendo os municípios de Colatina, Linhares, Aracruz e João Neiva, seu símbolo é um rio, representando o Rio Doce, maior curso d’água do nosso Estado."
+        },
+        {
+          "tag": "h2",
+          "text": "8°/ES Grupo Escoteiro Pedro Nolasco"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Negri Orestes s/n° Centro"
+        },
+        {
+          "tag": "h2",
+          "text": "2°/ES Grupo Escoteiro Marista"
+        },
+        {
+          "tag": "p",
+          "text": "Av. Champagnat, 225 Bairro Marista Tel: (27) 99763-4670"
+        },
+        {
+          "tag": "h2",
+          "text": "19°/ES Grupo Escoteiro Coqueiral"
+        },
+        {
+          "tag": "p",
+          "text": "Av. dos Coqueiros, s/n° Coquerial Tel: (27) 99256-4862"
+        },
+        {
+          "tag": "h2",
+          "text": "25°/ES Grupo Escoteiro Jequitibá"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Celeste Scarpatti, 90 Jeriquitibá Tel: (27) 3270-7977"
+        },
+        {
+          "tag": "h2",
+          "text": "35°/ES Grupo Escoteiro Linhares"
+        },
+        {
+          "tag": "p",
+          "text": "Av. Guaçui, s/n° Bairro Shell Tel: (27) 9984-7650"
+        },
+        {
+          "tag": "h2",
+          "text": "3 - Distrito Rio Jacú"
+        },
+        {
+          "tag": "p",
+          "text": "Formado por todos os municípios da Grande Vitória e a Região Serrana, está representado por um beija-flor, passarinho típico das Serras Capixabas."
+        },
+        {
+          "tag": "p",
+          "text": "É o distrito que conta com o maior número de Grupos Escoteiros."
+        },
+        {
+          "tag": "h2",
+          "text": "16º/ES Grupo Escoteiro Barão de Teffé"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Antônio Ataíde, 1077"
+        },
+        {
+          "tag": "p",
+          "text": "Centro"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27) 98832-6570"
+        },
+        {
+          "tag": "h2",
+          "text": "17º/ES Grupo Escoteiro Cidade das Cachoeiras"
+        },
+        {
+          "tag": "p",
+          "text": "Centro Cultural José Ribeiro Tristão"
+        },
+        {
+          "tag": "p",
+          "text": "Av. Roberto Hollunder, s/n°"
+        },
+        {
+          "tag": "p",
+          "text": "Centro"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27) 99927-1357"
+        },
+        {
+          "tag": "h2",
+          "text": "33º/ES Grupo Escoteiro Guerreiros de Helamã"
+        },
+        {
+          "tag": "p",
+          "text": "Horto Municipal de Maruípe"
+        },
+        {
+          "tag": "p",
+          "text": "Maruípe"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27) 9821-1599"
+        },
+        {
+          "tag": "h2",
+          "text": "2°/ES Grupo Escoteiro Loren Reno"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Independência, 26"
+        },
+        {
+          "tag": "p",
+          "text": "Cruzeiro do Sul"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27)99607-67"
+        },
+        {
+          "tag": "h2",
+          "text": "4°/ES Grupo Escoteiro Chefe Gilberto de BArros Brito"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Hilda Borges Vieira, 35125"
+        },
+        {
+          "tag": "p",
+          "text": "Muquiçaba"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27) 99721-0737"
+        },
+        {
+          "tag": "h2",
+          "text": "11°/ES Grupo Escoteiro do Mar Ilha de Vitória"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Belmiro Rodrigues da Silva. 145"
+        },
+        {
+          "tag": "p",
+          "text": "Enseada do Suá"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (27) 3322-7588"
+        },
+        {
+          "tag": "h2",
+          "text": "4 - Distrito Rio Itapemirim"
+        },
+        {
+          "tag": "p",
+          "text": "Abrangendo os municípios do sul do Estado, seu símbolo é uma garça, pássaro que até hoje pode ser visto nas pedras do Rio Itapemirim."
+        },
+        {
+          "tag": "h2",
+          "text": "6º/ES Grupo Escoteiro Baden Powell"
+        },
+        {
+          "tag": "p",
+          "text": "Atílio Vivacqua"
+        },
+        {
+          "tag": "p",
+          "text": "Praça da Prefeitura Municipal"
+        },
+        {
+          "tag": "p",
+          "text": "Praça José Valentim, 2"
+        },
+        {
+          "tag": "p",
+          "text": "Centro"
+        },
+        {
+          "tag": "p",
+          "text": "Tel: (28) 99917-5917"
+        },
+        {
+          "tag": "h2",
+          "text": "32º/ES Grupo Escoteiro Marapé"
+        },
+        {
+          "tag": "p",
+          "text": "Atílio Vivacqua"
+        },
+        {
+          "tag": "p",
+          "text": "Praça da Prefeitura Municipal"
+        },
+        {
+          "tag": "p",
+          "text": "Praça José Valentim, 2"
+        },
+        {
+          "tag": "p",
+          "text": "Centro"
+        },
+        {
+          "tag": "h2",
+          "text": "34º/ES Grupo Escoteiro Mimosos do Sul"
+        },
+        {
+          "tag": "p",
+          "text": "Mimoso do Sul"
+        },
+        {
+          "tag": "p",
+          "text": "Sítio Chafariz"
+        },
+        {
+          "tag": "p",
+          "text": "Rua Crispim Braga, s/n°"
+        },
+        {
+          "tag": "p",
+          "text": "Pombal"
+        }
+      ],
+      "links": []
+    },
+    "equipe.html": {
+      "title": "Equipe Regional",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Equipe Regional"
+        },
+        {
+          "tag": "h2",
+          "text": "Diretoria"
+        },
+        {
+          "tag": "h2",
+          "text": "Ricardo Coelho"
+        },
+        {
+          "tag": "h2",
+          "text": "Flavio Rodrigues"
+        },
+        {
+          "tag": "h2",
+          "text": "Sandra Regina Fiorio"
+        },
+        {
+          "tag": "p",
+          "text": "Diretora Regional de Gestão de Adultos"
+        },
+        {
+          "tag": "h2",
+          "text": "Luciana Kismit"
+        },
+        {
+          "tag": "p",
+          "text": "Diretora Regional de Métodos Educativos"
+        },
+        {
+          "tag": "h2",
+          "text": "Rita de Cássia Pientznauer"
+        },
+        {
+          "tag": "p",
+          "text": "Diretora Regional de Gestão Administrativa"
+        },
+        {
+          "tag": "h2",
+          "text": "Leonardo Vilar"
+        },
+        {
+          "tag": "h2",
+          "text": "Comissão fiscal"
+        },
+        {
+          "tag": "h2",
+          "text": "Definir"
+        },
+        {
+          "tag": "h2",
+          "text": "Equipe Administrativa"
+        },
+        {
+          "tag": "h2",
+          "text": "Daiane Figna"
+        },
+        {
+          "tag": "h2",
+          "text": "Luiz Severino Neto"
+        },
+        {
+          "tag": "h2",
+          "text": "George Christopher Rocio"
+        },
+        {
+          "tag": "h2",
+          "text": "Yvna de Salles Mol Lembi Ferreira"
+        },
+        {
+          "tag": "h2",
+          "text": "Equipe Gestão de Adultos"
+        },
+        {
+          "tag": "h2",
+          "text": "Jodelson Aguilar Sabino"
+        },
+        {
+          "tag": "h2",
+          "text": "Equipe de Métodos Educativos"
+        },
+        {
+          "tag": "h2",
+          "text": "Denise Coutinho Endringer"
+        },
+        {
+          "tag": "h2",
+          "text": "Vinícius Ferreira Santi"
+        },
+        {
+          "tag": "h2",
+          "text": "Gerson Felipe Paiva Novais"
+        },
+        {
+          "tag": "h2",
+          "text": "Hudson Meireles Cerri"
+        }
+      ],
+      "links": []
+    },
+    "fale-conosco.html": {
+      "title": "Fale Conosco",
+      "blocks": [
+        {
+          "tag": "li",
+          "text": "Fale Conosco – UEB – ES Pular para o conteúdo Menu SEJA ESCOTEIRO INSTITUCIONAL O QUE FAZEMOS JÁ SOU ESCOTEIRO SEJA ESCOTEIRO Seja Escoteiro"
+        },
+        {
+          "tag": "li",
+          "text": "Primórdios do Escotismo Capixaba"
+        },
+        {
+          "tag": "li",
+          "text": "Distritos Escoteiros"
+        },
+        {
+          "tag": "li",
+          "text": "Equipe Regional"
+        },
+        {
+          "tag": "li",
+          "text": "Política de Tratamento de Dados"
+        },
+        {
+          "tag": "li",
+          "text": "Fale Conosco"
+        },
+        {
+          "tag": "li",
+          "text": "Destaques"
+        },
+        {
+          "tag": "li",
+          "text": "Próximos Eventos"
+        },
+        {
+          "tag": "li",
+          "text": "Noticias"
+        },
+        {
+          "tag": "li",
+          "text": "Downloads"
+        },
+        {
+          "tag": "li",
+          "text": "Pré-inscrição"
+        },
+        {
+          "tag": "li",
+          "text": "DOE"
+        },
+        {
+          "tag": "li",
+          "text": "ENG"
+        },
+        {
+          "tag": "li",
+          "text": "PAXTU"
+        },
+        {
+          "tag": "h2",
+          "text": "Tem alguma dúvida?"
+        },
+        {
+          "tag": "h2",
+          "text": "Escreva para nós!"
+        },
+        {
+          "tag": "p",
+          "text": "Você pode entrar em contato com a União dos Escoteiros do Brasil, Região do Espírito Santo de diversas formas:"
+        },
+        {
+          "tag": "p",
+          "text": "1- Ligue ou envie um e-mail para algum membro da Equipe Regional utilizando os dados disponíveis na página que apresenta a Equipe Regional ; 2- Ligue para o Escritório Regional da União dos Escoteiros do Brasil, Espírito Santo nos dias úteis de 8h às 11h e de 13h às 18h, no telefone +55 27 99758-2263; 3- Compareça, nos dias úteis de 8h às 11h e de 13h às 18h, ao Escritório Regional da União dos Escoteiros do Brasil, Espírito Santo, localizado no endereço que aparece no rodapé, no lado esquerdo de qualquer página desse site; 4- Preencha e envie o formulário de contato abaixo e clique no botão ENVIAR."
+        },
+        {
+          "tag": "p",
+          "text": "Comentários ou perguntas são bem-vindos."
+        },
+        {
+          "tag": "h2",
+          "text": "2023 Escoteiros do Brasil - Todos os direitos reservados"
+        },
+        {
+          "tag": "li",
+          "text": "Sobre nós"
+        },
+        {
+          "tag": "li",
+          "text": "Perguntas Frequentes"
+        },
+        {
+          "tag": "li",
+          "text": "Contato"
+        },
+        {
+          "tag": "li",
+          "text": "Programa de Integridade"
+        }
+      ],
+      "links": [
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/06/Politica_de_tratamento_de_dados.pdf",
+          "text": "Política de Tratamento de Dados"
+        }
+      ]
+    },
+    "downloads.html": {
+      "title": "Downloads",
+      "blocks": [
+        {
+          "tag": "li",
+          "text": "Downloads – UEB – ES Pular para o conteúdo Menu SEJA ESCOTEIRO INSTITUCIONAL O QUE FAZEMOS JÁ SOU ESCOTEIRO SEJA ESCOTEIRO Seja Escoteiro"
+        },
+        {
+          "tag": "li",
+          "text": "Primórdios do Escotismo Capixaba"
+        },
+        {
+          "tag": "li",
+          "text": "Distritos Escoteiros"
+        },
+        {
+          "tag": "li",
+          "text": "Equipe Regional"
+        },
+        {
+          "tag": "li",
+          "text": "Política de Tratamento de Dados"
+        },
+        {
+          "tag": "li",
+          "text": "Fale Conosco"
+        },
+        {
+          "tag": "li",
+          "text": "Destaques"
+        },
+        {
+          "tag": "li",
+          "text": "Próximos Eventos"
+        },
+        {
+          "tag": "li",
+          "text": "Noticias"
+        },
+        {
+          "tag": "li",
+          "text": "Downloads"
+        },
+        {
+          "tag": "li",
+          "text": "Pré-inscrição"
+        },
+        {
+          "tag": "li",
+          "text": "DOE"
+        },
+        {
+          "tag": "li",
+          "text": "ENG"
+        },
+        {
+          "tag": "li",
+          "text": "PAXTU"
+        },
+        {
+          "tag": "li",
+          "text": "Solicitações"
+        },
+        {
+          "tag": "li",
+          "text": "Alerta Dirigentes"
+        },
+        {
+          "tag": "li",
+          "text": "Atas da Assembleias Regionas"
+        },
+        {
+          "tag": "li",
+          "text": "Calendarios"
+        },
+        {
+          "tag": "li",
+          "text": "Docs distintivos especiais"
+        },
+        {
+          "tag": "li",
+          "text": "Financeiro"
+        },
+        {
+          "tag": "li",
+          "text": "Outros"
+        },
+        {
+          "tag": "li",
+          "text": "Registro Anual"
+        },
+        {
+          "tag": "li",
+          "text": "Relatórios Regionais"
+        },
+        {
+          "tag": "li",
+          "text": "Resoluções da Diretoria Regional"
+        },
+        {
+          "tag": "h2",
+          "text": "2023 Escoteiros do Brasil - Todos os direitos reservados"
+        },
+        {
+          "tag": "li",
+          "text": "Sobre nós"
+        },
+        {
+          "tag": "li",
+          "text": "Perguntas Frequentes"
+        },
+        {
+          "tag": "li",
+          "text": "Contato"
+        },
+        {
+          "tag": "li",
+          "text": "Programa de Integridade"
+        },
+        {
+          "tag": "h2",
+          "text": "CATAR"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 01-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 02-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 03-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 04-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 05-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 06-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 07-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 08-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Alerta Dirigentes 09-2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 03/03/2024"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros Do Brasil – Região do Espírito Santo de 03/03/2024"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 12/03/2023"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros Do Brasil – Região do Espírito Santo de 12/03/2023"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 06/03/2022"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 06/03/2022"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 28/03/2021"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 28/03/2021"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 08/08/2020"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros Do Brasil – Região do Espírito Santo de 08/08/2020"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 24/03/2019"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 24/03/2019"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 25/03/2018"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 25/03/2018"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 12/03/2017"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros Do Brasil – Região do Espírito Santo de 12/03/2017"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 08/02/2016"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 08/02/2016"
+        },
+        {
+          "tag": "h2",
+          "text": "Ata da Reunião Ordinária 22/02/2014"
+        },
+        {
+          "tag": "p",
+          "text": "Ata da Reunião Ordinária da Assembleia Regional da União dos Escoteiros do Brasil – Região do Espírito Santo de 22/02/2014"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2024 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2024"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2023 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2023"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2022 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2022"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2021-2 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2021/2"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2021 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2021"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2020 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2020"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2018 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2018"
+        },
+        {
+          "tag": "h2",
+          "text": "Calendário 2017 UEB Região do Espírito Santo"
+        },
+        {
+          "tag": "p",
+          "text": "Calendário 2017"
+        },
+        {
+          "tag": "h2",
+          "text": "Cruzeiro do Sul"
+        },
+        {
+          "tag": "h2",
+          "text": "Liz de Ouro"
+        },
+        {
+          "tag": "h2",
+          "text": "Escoteiro da Pátria"
+        },
+        {
+          "tag": "h2",
+          "text": "Insíngnia de BP"
+        },
+        {
+          "tag": "h2",
+          "text": "Parecer da Comissão Fiscal 2023"
+        },
+        {
+          "tag": "p",
+          "text": "Parecer da Comissão Fiscal 2023"
+        },
+        {
+          "tag": "h2",
+          "text": "Balanço e DRE 2023"
+        },
+        {
+          "tag": "p",
+          "text": "Balanço e DRE UEB-ES jan a dez 2023"
+        },
+        {
+          "tag": "h2",
+          "text": "Parecer da Comissão Fiscal"
+        },
+        {
+          "tag": "p",
+          "text": "Demonstrações contábeis 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "DRE 2020"
+        },
+        {
+          "tag": "p",
+          "text": "Demonstrações contábeis 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "DRE 2019"
+        },
+        {
+          "tag": "p",
+          "text": "DRE 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "Parecer da Comissão Fiscal"
+        },
+        {
+          "tag": "p",
+          "text": "Demonstrações contábeis 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "DRE 2020"
+        },
+        {
+          "tag": "p",
+          "text": "Demonstrações contábeis 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "DRE 2019"
+        },
+        {
+          "tag": "p",
+          "text": "DRE 2019"
+        },
+        {
+          "tag": "h2",
+          "text": "Balanço Patrimonial 2020"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Parecer da Comissão Fiscal – Demonstrações contábeis 2020"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Parecer da Comissão Fiscal"
+        },
+        {
+          "tag": "p",
+          "text": "Demonstrações contábeis 2021"
+        },
+        {
+          "tag": "h2",
+          "text": "DRE 2021"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Balanço Patrimonial 2021"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Balanço Patrimonial"
+        },
+        {
+          "tag": "p",
+          "text": "DRE – Parecer CF – ano base 2022"
+        },
+        {
+          "tag": "h2",
+          "text": "Informações"
+        },
+        {
+          "tag": "p",
+          "text": "Ingresso Unidade Escoteira Local"
+        },
+        {
+          "tag": "h2",
+          "text": "Palestra Informativa atual abertura de UEL nov 2020 parte 2"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Colegiado de APF"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Dados da Infraestrutura do local"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem"
+        },
+        {
+          "tag": "h2",
+          "text": "Valores Registro Anual 2021"
+        },
+        {
+          "tag": "p",
+          "text": "Região Escoteira do Espírito Santo"
+        },
+        {
+          "tag": "h2",
+          "text": "Valores Registro Anual 2022"
+        },
+        {
+          "tag": "p",
+          "text": "Região Escoteira do Espírito Santo"
+        },
+        {
+          "tag": "h2",
+          "text": "Relatório Regional 2016"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Relatório Regional 2017"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Relatório Regional 2021"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Relatório Regional 2022"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolução UEBES 05-2025"
+        },
+        {
+          "tag": "p",
+          "text": "Gratuidade Parcial em Atividades e Cursos"
+        },
+        {
+          "tag": "h2",
+          "text": "Cargos e Funções"
+        },
+        {
+          "tag": "p",
+          "text": "Cargos e Funções – Nivel Regional"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolução UEBES 03-2025"
+        },
+        {
+          "tag": "p",
+          "text": "Equipe Regional de Espaços Seguros"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolução UEBES 04-2025"
+        },
+        {
+          "tag": "p",
+          "text": "Comissão Regional Pioneira"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolução UEBES 03_2022"
+        },
+        {
+          "tag": "p",
+          "text": "Atualização dos protocolos"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 02-2022"
+        },
+        {
+          "tag": "p",
+          "text": "Atualização dos protocolos"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 01-2022-COVID"
+        },
+        {
+          "tag": "p",
+          "text": "Atualização dos protocolos"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 01-2014 revogacao resolucoes"
+        },
+        {
+          "tag": "p",
+          "text": "Lorem ipsum dolor sit"
+        },
+        {
+          "tag": "h2",
+          "text": "resolucao UEBES 02-2014"
+        },
+        {
+          "tag": "p",
+          "text": "contribuicao regional anual"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 03-2014"
+        },
+        {
+          "tag": "p",
+          "text": "solicitacao distintivos especiais"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 04-2014"
+        },
+        {
+          "tag": "p",
+          "text": "abertura de UEL"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 05-2014"
+        },
+        {
+          "tag": "p",
+          "text": "colegiado regional de APF"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao uebes 06-2014"
+        },
+        {
+          "tag": "p",
+          "text": "diretrizes regionais de formacao"
+        },
+        {
+          "tag": "h2",
+          "text": "Resolucao UEBES 07-2014"
+        },
+        {
+          "tag": "p",
+          "text": "autorizacao realizacao atividade externa"
+        }
+      ],
+      "links": [
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/06/Politica_de_tratamento_de_dados.pdf",
+          "text": "Política de Tratamento de Dados"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes01-2016.pdf",
+          "text": "Alerta-Dirigentes01-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes01-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes02-2016.pdf",
+          "text": "Alerta-Dirigentes02-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes02-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes03-2016.pdf",
+          "text": "Alerta-Dirigentes03-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes03-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes04-2016.pdf",
+          "text": "Alerta-Dirigentes04-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes04-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes05-2016.pdf",
+          "text": "Alerta-Dirigentes05-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes05-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes06-2016.pdf",
+          "text": "Alerta-Dirigentes06-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes06-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes07-2016.pdf",
+          "text": "Alerta-Dirigentes07-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes07-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes08-2016.pdf",
+          "text": "Alerta-Dirigentes08-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes08-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes-09-2016.pdf",
+          "text": "Alerta-Dirigentes-09-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Alerta-Dirigentes-09-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/2024_Ata_ARO_UEBES_03_03_2024.pdf",
+          "text": "2024_Ata_ARO_UEBES_03_03_2024.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/2024_Ata_ARO_UEBES_03_03_2024.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-Do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2023.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-Do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2023.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-Do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2023.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-06-03-2022.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-06-03-2022.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-06-03-2022.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-28-03-2021.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-28-03-2021.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-28-03-2021.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-08-2020.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-08-2020.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-08-2020.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-24-03-2019.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-24-03-2019.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-24-03-2019.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-25-03-2018.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-25-03-2018.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-25-03-2018.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2017.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2017.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-12-03-2017.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-02-2016.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-02-2016.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-08-02-2016.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-22-02-2014.pdf",
+          "text": "Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-22-02-2014.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Ata-da-Reuniao-Ordinaria-da-Assembleia-Regional-da-Uniao-dos-Escoteiros-do-Brasil-–-Regiao-do-Espirito-Santo-de-22-02-2014.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/2024-6-UEB-ES-calendario-anual-VERSAO-14.03.2024.pdf",
+          "text": "2024-6-UEB-ES-calendario-anual-VERSAO-14.03.2024.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/2024-6-UEB-ES-calendario-anual-VERSAO-14.03.2024.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2023-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2023-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2023-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2022-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2022-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2022-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2021-2-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2021-2-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2021-2-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2021-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2021-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2021-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2020-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2020-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2020-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2018-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2018-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2018-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2017-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Calendario-2017-UEB-–-Regiao-do-Espirito-Santo.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/10/Calendario-2017-UEB-–-Regiao-do-Espirito-Santo.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/Parecer-Fiscal-2023.pdf",
+          "text": "Parecer-Fiscal-2023.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Parecer-Fiscal-2019-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/BALANCO-E-DRE-UEB-ES-JAN-A-DEZ-2023.pdf",
+          "text": "BALANCO-E-DRE-UEB-ES-JAN-A-DEZ-2023.pdf"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2024/04/BALANCO-E-DRE-UEB-ES-JAN-A-DEZ-2023-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Parecer-Fiscal-2019-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/DRE-2020-UEB-ES-assinado.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/DRE-UEB-ES-2019.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Parecer-Fiscal-2019-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/DRE-2020-UEB-ES-assinado.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/DRE-UEB-ES-2019.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/BALANCO-PATRIMONIAL-2020-UEB-ES-assinado.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Parecer_Fiscal_2020_signed.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Parecer-Fiscal-2021.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/DRE-2021-UEB-ES.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/BALANCO-PATRIMONIAL-2021-UEB-ES-2.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Balanco-DRE-Parecer-CF-2022-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Informacoes-–-Ingresso-Unidade-Escoteira-Local.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Palestra_Informativa_atual_abertura-de-UEL_nov_2020_parte_2.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Colegiado-de-APF.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Dados-da-Infraestrutura-do-local.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Of_DP_024_2021_11_07_Contribuicao-Associativa2022.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/relatorio-da-regiao-escoteira-do-espirito-santo-2016-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/relatorio-2017.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/relatorio-anual-2021-UEB-ES-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/2022-Relatorio-Anual.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2025/10/05-2025-Resolucao-Numero-005-2025-Gratuidade.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2025/07/01-2025-Perfis-Cargos-e-Funcoes-Nivel-Regional.docx.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2025/09/03-2025-Resolucao-Numero-003-2025.docx.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2025/09/04-2025-Resolucao-Numero-004-2025.docx.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-03_2022_Atualizacao-dos-protocolos-sanitarios.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao_02-2022-2.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/Resoluo_01_2022_Covid_signed.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-01-2014-revogacao-resolucoes-1.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-02-2014-contribuicao-regional-anual-2.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-03-2014-solicitacao-distintivos-especiais.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-04-2014-abertura-de-uel.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-05-2014-colegiado-regional-de-APF.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-uebes-06-2014-diretrizes-regionais-de-formacao.pdf",
+          "text": "Download"
+        },
+        {
+          "href": "http://escoteiroses.org.br/wp-content/uploads/2023/12/resolucao-UEBES-07-2014-autorizacao-realizacao-atividade-externa.pdf",
+          "text": "Download"
+        }
+      ]
+    },
+    "pre-inscricao.html": {
+      "title": "Processo de pré-inscrição",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Pré-inscrição em iniciativas de formação"
+        },
+        {
+          "tag": "p",
+          "text": "O processo de pré-inscrição é composto pelos passos seguintes. Clique aqui para fazer o download do desenho do processo de pré-inscrição em formato BPMN ."
+        },
+        {
+          "tag": "h2",
+          "text": "Alinhar com o APF"
+        },
+        {
+          "tag": "p",
+          "text": "O interessado em participar do curso, módulo ou oficina alinha com seu APF sobre seu interesse, preparação e disponibilidade para particiapr da iniciativa de formação"
+        },
+        {
+          "tag": "h2",
+          "text": "Preencher o Formulário de pré-inscrição"
+        },
+        {
+          "tag": "p",
+          "text": "Você clica no link para acessar o formulário de pré-inscrição."
+        },
+        {
+          "tag": "h2",
+          "text": "Aguardar aprovação do APF"
+        },
+        {
+          "tag": "p",
+          "text": "A pré-inscrição só é confirmada depois que o APF responde o e-mail de consulta aprovando a pré-inscrição."
+        },
+        {
+          "tag": "h2",
+          "text": "Aguardar atingir o número mínimo"
+        },
+        {
+          "tag": "p",
+          "text": "A oferta de cada iniciativa de formação está condicionada ao número mínimo de pré-inscritos confirmados pelo APF. Quando é atingido este número, o processo de oferta da iniciativa de formação é iniciado."
+        },
+        {
+          "tag": "h2",
+          "text": "Receber comunicado de inscrições abertas"
+        },
+        {
+          "tag": "p",
+          "text": "A inscrição para uma nova turma da iniciativa de formação é aberta no Paxtu assim que o número mínimo de pré-inscritos é atingido e os pré-inscritos são imediatamente comunicados sobre a abertura das inscrições, mesmo antes da publicação da oferta no site Regional."
+        },
+        {
+          "tag": "h2",
+          "text": "Aberta 24x365"
+        },
+        {
+          "tag": "p",
+          "text": "Diferente da inscrição, que é aberta por um prazo curto e definido, antes do início de cada turma, a pré-inscrição fica aberta 24h por dia, 365 dias por ano."
+        },
+        {
+          "tag": "h2",
+          "text": "APF junto desde o início"
+        },
+        {
+          "tag": "p",
+          "text": "O APF precisa aprovar a pré-inscrição para que seja efetivada. Assim, é estimulada a interação entre APF e assessorado."
+        },
+        {
+          "tag": "h2",
+          "text": "Oferta de inscrição sob demanda"
+        },
+        {
+          "tag": "p",
+          "text": "A quantidade de pré-inscritos direciona a oferta de cursos, oficinas e módulos que tem mais demanda na região."
+        },
+        {
+          "tag": "h2",
+          "text": "Lista de inicativas de formação disponíveis para pré-inscrição​"
+        },
+        {
+          "tag": "p",
+          "text": "A realização da pré-inscrição não garante oferta e nem a inscrição do voluntário na iniciativa de formação, caso ela seja oferecida."
+        }
+      ],
+      "links": []
+    }
+  }
+}
